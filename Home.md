@@ -19,12 +19,11 @@ Dobot Magician Wiki
 
 ## Совместимое ПО
 
-3D печать
-
-Repetier Host
-Cura
-Slic3r
-[LaserWeb](http://openhardwarecoza.github.io/LaserWeb2/) - перевод растровых изображений в g-код 
+* [Repetier Host](https://www.repetier.com/)
+* [Cura](https://ultimaker.com/en/products/cura-software)
+* [Slic3r](http://slic3r.org/)
+* [LaserWeb](http://openhardwarecoza.github.io/LaserWeb2/) - перевод растровых изображений в g-код
+* [GrblController](https://github.com/zapmaker/GrblHoming/releases)
 
 ## Применение
 
