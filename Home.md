@@ -13,6 +13,7 @@
 | Лазерный диод | 405 nm 500mW |
 | Программируемые порты ввода-вывода | 10 шт |
 | Подключение к ПК | USB /WIFI / Bluetooth |
+| USB <-> UART конвертер | [CH340](https://www.olimex.com/Products/Breadboarding/BB-CH340T/resources/CH340DS1.PDF)/[CH341](http://data.oomipood.ee/drivers//ch341a_programmer/CH341_chip.pdf) |
 | Материал корпуса | алюминий 6061 |
 | Совместимость с Arduino | да |
 | Нативно поддерживаемые форматы | *.svg, *.plt, *.gcode |
